@@ -1,0 +1,7 @@
+{
+  "name": "Venda Fácil PAP - Controle de Vendas Porta a Porta",
+  "description": "Um aplicativo completo para vendedores porta a porta, integrando controle financeiro, estoque, PDV e mapeamento de rotas em tempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
